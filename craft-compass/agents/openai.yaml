@@ -1,0 +1,4 @@
+interface:
+  display_name: "Craft Compass"
+  short_description: "Quality-first product thinking and delivery rules."
+  default_prompt: "Use this playbook to turn product ideas into clear decisions, UX direction, and staged implementation plans."
